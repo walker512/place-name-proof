@@ -1,0 +1,11 @@
+place_id,area_id,locale,label,source_ref
+demo-north-hall,demo-north,en,Lantern Hall,north-guide-v1
+demo-south-hall,demo-south,en,Lantern Hall,south-guide-v1
+demo-north-hall,demo-north,zh-Hans,纸灯厅,north-guide-v1
+demo-north-hall,demo-north,zh-Hant,紙燈廳,north-guide-v1
+demo-south-hall,demo-south,ja,紙灯の間,south-guide-v1
+demo-east-arcade,demo-east,fr,Café Azur,east-guide-v1
+demo-east-kiosk,demo-east,fr,Cafe Azur,east-guide-v1
+demo-north-hall,demo-north,en,Lantern Hall,north-index-v2
+demo-west-way-a,demo-west,en,Willow Way,west-guide-v1
+demo-west-way-b,demo-west,en,Willow Way,west-index-v2
